@@ -6,9 +6,9 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Release tag, must equal version= in module.prop (for example v1.8.0)"
+        description: "Release tag, must equal version= in module.prop (for example v2.0)"
         required: true
-        default: "v1.8.0"
+        default: "v2.0"
 
 permissions:
   contents: write
